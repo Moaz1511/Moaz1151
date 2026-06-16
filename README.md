@@ -9,7 +9,7 @@
   <a href="https://github.com/moaz1511" target="_blank" style="text-decoration: none;">
     <img src="https://img.icons8.com/material-outlined/32/000000/github.png" alt="GitHub"/>
   </a>
-  <a href="https://moaz.infinityfreeapp.com/" target="_blank" style="text-decoration: none;">
+  <a href="https://moaz.digital/" target="_blank" style="text-decoration: none;">
     <img src="https://img.icons8.com/dusk/32/resume.png" alt="Portfolio"/>
   </a>
   <a href="https://www.facebook.com/Moaz1511/" target="_blank" style="text-decoration: none;">
